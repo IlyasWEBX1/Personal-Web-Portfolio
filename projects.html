@@ -1,19 +1,18 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portfolio Projects - Showcasing all projects and repositories"
+      content="Projects by Ilyas Wahyu Bharata, an Informatics graduate showcasing web development, data processing, analytics, and IT skills."
     />
-    <meta name="author" content="Your Name" />
+    <meta name="author" content="Ilyas Wahyu Bharata" />
     <meta
       name="keywords"
-      content="portfolio projects, web development projects, github repositories, react projects, node.js projects, full stack projects"
+      content="Ilyas Wahyu Bharata, portfolio projects, data processing, Excel, SQL, Django, PostgreSQL, Informatics"
     />
 
-    <!-- Favicon -->
     <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
     <link
       rel="apple-touch-icon"
@@ -21,76 +20,72 @@
       href="assets/apple-touch-icon.png"
     />
 
-    <!-- Canonical URL -->
+    <!-- Replace these URLs after deploying your website -->
     <link rel="canonical" href="https://yourwebsite.com/projects.html" />
 
-    <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://yourwebsite.com/projects.html" />
-    <meta property="og:title" content="Portfolio - Projects" />
+    <meta property="og:title" content="Projects | Ilyas Wahyu Bharata" />
     <meta
       property="og:description"
-      content="All my projects and GitHub repositories"
+      content="Explore my projects in data processing, analytics, and information technology."
     />
     <meta
       property="og:image"
       content="https://yourwebsite.com/assets/og-image.jpg"
     />
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Projects | Ilyas Wahyu Bharata" />
     <meta
-      property="twitter:url"
-      content="https://yourwebsite.com/projects.html"
-    />
-    <meta property="twitter:title" content="Portfolio - Projects" />
-    <meta
-      property="twitter:description"
-      content="All my projects and GitHub repositories"
+      name="twitter:description"
+      content="Explore my projects in data processing, analytics, and information technology."
     />
     <meta
-      property="twitter:image"
+      name="twitter:image"
       content="https://yourwebsite.com/assets/og-image.jpg"
     />
 
-    <title>Portfolio - Projects</title>
+    <title>Projects | Ilyas Wahyu Bharata</title>
     <link rel="stylesheet" href="styles.css" />
 
-    <!-- Structured Data (JSON-LD) -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
-        "name": "Portfolio Projects",
-        "description": "Showcasing all web development projects and repositories",
+        "name": "Projects | Ilyas Wahyu Bharata",
+        "description": "A portfolio of academic and personal projects involving data processing, analytics, and information technology.",
         "url": "https://yourwebsite.com/projects.html",
         "author": {
           "@type": "Person",
-          "name": "Your Name",
-          "jobTitle": "Full Stack Developer"
+          "name": "Ilyas Wahyu Bharata",
+          "jobTitle": "Informatics Graduate"
         }
       }
     </script>
   </head>
+
   <body>
-    <!-- Skip to main content link for accessibility -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <header class="header">
       <nav class="navbar">
         <div class="container">
           <div class="nav-brand">
-            <a href="index.html">Portfolio</a>
+            <a href="index.html">Ilyas Bharata</a>
           </div>
+
           <ul class="nav-menu" id="navMenu">
             <li><a href="index.html">Home</a></li>
             <li><a href="projects.html" class="active">Projects</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
+
           <button
             class="nav-toggle"
             id="navToggle"
             aria-label="Toggle navigation"
+            aria-expanded="false"
           >
             <span></span>
             <span></span>
@@ -103,9 +98,11 @@
     <main id="main-content">
       <section class="projects-hero">
         <div class="container">
-          <h1 class="page-title">My Projects</h1>
+          <p class="hero-eyebrow">MY WORK</p>
+          <h1 class="page-title">Projects & Practical Experience</h1>
           <p class="page-subtitle">
-            The projects I've built and the technologies I use
+            A collection of academic and personal projects where I apply
+            programming, data processing, analytics, and problem-solving skills.
           </p>
         </div>
       </section>
@@ -113,274 +110,248 @@
       <section class="projects-section">
         <div class="container">
           <div class="projects-grid" id="projectsGrid">
-            <div class="project-card-large">
+            <!-- Project 1: Undergraduate thesis -->
+            <article class="project-card-large">
               <div class="project-image">
                 <div
                   class="image-placeholder"
                   role="img"
-                  aria-label="Project image"
+                  aria-label="Digital product catalog project screenshot placeholder"
                 >
-                  Project Image
-                </div>
-                <!-- When you add a real image, use it like this:
-                <img src="assets/projects/project.jpg" alt="Project title and description" loading="lazy" />
-                -->
-              </div>
-              <div class="project-info">
-                <h3>E-Commerce Platform</h3>
-                <p>
-                  A modern e-commerce platform built with React and Node.js. It
-                  includes user authentication, payment integration, and an
-                  admin panel.
-                </p>
-                <div class="project-tech">
-                  <span class="tech-tag">React</span>
-                  <span class="tech-tag">Node.js</span>
-                  <span class="tech-tag">MongoDB</span>
-                  <span class="tech-tag">Stripe API</span>
-                </div>
-                <div class="project-links">
-                  <a
-                    href="https://demo.example.com"
-                    class="project-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Live Demo</a
-                  >
-                  <a
-                    href="https://github.com/username/ecommerce"
-                    class="project-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >GitHub Repo</a
-                  >
+                  <img
+                    src="assets/projects/product-catalog.png"
+                    alt="Screenshot of the digital product catalog and analytics dashboard"
+                    loading="lazy"
+                    onerror="
+                      this.style.display = 'none';
+                      this.nextElementSibling.style.display = 'flex';
+                    "
+                  />
                 </div>
               </div>
-            </div>
 
-            <div class="project-card-large">
-              <div class="project-image">
-                <div
-                  class="image-placeholder"
-                  role="img"
-                  aria-label="Project image"
-                >
-                  Project Image
-                </div>
-                <!-- When you add a real image, use it like this:
-                <img src="assets/projects/project.jpg" alt="Project title and description" loading="lazy" />
-                -->
-              </div>
               <div class="project-info">
-                <h3>Task Management App</h3>
+                <p class="hero-eyebrow">ACADEMIC PROJECT</p>
+                <h2>Digital Product Catalog & Analytics System</h2>
+
                 <p>
-                  A task management application designed for team collaboration.
-                  It includes real-time updates, drag-and-drop functionality,
-                  and detailed reporting.
+                  Designed and developed a digital product catalog for CV CKA
+                  Solo, featuring product management, analytical insights, and
+                  content-based product recommendations.
                 </p>
+
+                <p>
+                  The recommendation system uses product names, descriptions,
+                  brands, tags, and category similarity to suggest relevant
+                  products. I also evaluated the system through usability
+                  testing and performance testing.
+                </p>
+
                 <div class="project-tech">
-                  <span class="tech-tag">Vue.js</span>
-                  <span class="tech-tag">Express</span>
-                  <span class="tech-tag">Socket.io</span>
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Django REST Framework</span>
+                  <span class="tech-tag">React.js</span>
                   <span class="tech-tag">PostgreSQL</span>
+                  <span class="tech-tag">Data Analysis</span>
+                  <span class="tech-tag">JMeter</span>
                 </div>
+
                 <div class="project-links">
+                  <!-- Add the real deployment URL if it is still accessible -->
                   <a
-                    href="https://demo.example.com"
+                    href="YOUR_LIVE_DEMO_URL"
                     class="project-link"
                     target="_blank"
                     rel="noopener noreferrer"
-                    >Live Demo</a
                   >
+                    Live Demo
+                  </a>
+                  <!-- Add your actual public repository URL -->
                   <a
-                    href="https://github.com/username/taskmanager"
+                    href="YOUR_GITHUB_REPOSITORY_URL"
                     class="project-link"
                     target="_blank"
                     rel="noopener noreferrer"
-                    >GitHub Repo</a
                   >
+                    Source Code
+                  </a>
                 </div>
               </div>
-            </div>
+            </article>
 
-            <div class="project-card-large">
+            <!-- Project 2: Excel and data reporting -->
+            <article class="project-card-large">
               <div class="project-image">
                 <div
                   class="image-placeholder"
                   role="img"
-                  aria-label="Project image"
+                  aria-label="Excel project screenshot placeholder"
                 >
-                  Project Image
+                  <img
+                    src="assets/projects/excel-dashboard.png"
+                    alt="Excel data analysis and reporting project screenshot"
+                    loading="lazy"
+                    width="200%"
+                    height="200%"
+                  />
                 </div>
-                <!-- When you add a real image, use it like this:
-                <img src="assets/projects/project.jpg" alt="Project title and description" loading="lazy" />
-                -->
               </div>
+
               <div class="project-info">
-                <h3>Weather Dashboard</h3>
+                <p class="hero-eyebrow">DATA & SPREADSHEETS</p>
+                <h2>Excel Data Processing & Reporting</h2>
+
                 <p>
-                  An interactive dashboard that visualizes weather data. It
-                  offers multi-city support, weekly forecasts, and detailed
-                  meteorological information.
+                  A practical spreadsheet project focused on organizing raw
+                  data, cleaning inconsistent entries, applying formulas,
+                  summarizing results, and presenting information in a clear
+                  reporting format.
                 </p>
+
+                <p>
+                  This project is intended to demonstrate spreadsheet skills
+                  relevant to administrative work, data entry, and reporting.
+                  Replace this description with the actual tasks and results
+                  once the project is completed.
+                </p>
+
                 <div class="project-tech">
-                  <span class="tech-tag">JavaScript</span>
-                  <span class="tech-tag">Chart.js</span>
-                  <span class="tech-tag">OpenWeather API</span>
-                  <span class="tech-tag">CSS3</span>
+                  <span class="tech-tag">Microsoft Excel</span>
+                  <span class="tech-tag">Data Cleaning</span>
+                  <span class="tech-tag">Formulas</span>
+                  <span class="tech-tag">Data Reporting</span>
                 </div>
+
                 <div class="project-links">
-                  <a
-                    href="https://demo.example.com"
-                    class="project-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Live Demo</a
-                  >
-                  <a
-                    href="https://github.com/username/weather-dashboard"
-                    class="project-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >GitHub Repo</a
-                  >
+                  <span class="project-link">In Progress</span>
                 </div>
               </div>
-            </div>
+            </article>
 
-            <div class="project-card-large">
+            <!-- Project 3: SQL -->
+            <article class="project-card-large">
               <div class="project-image">
+                <img
+                  src="assets/projects/sql-analysis.jpg"
+                  alt="SQL queries and database analysis project screenshot"
+                  loading="lazy"
+                  onerror="
+                    this.style.display = 'none';
+                    this.nextElementSibling.style.display = 'flex';
+                  "
+                />
                 <div
                   class="image-placeholder"
                   role="img"
-                  aria-label="Project image"
+                  aria-label="SQL project screenshot placeholder"
+                  style="display: none"
                 >
-                  Project Image
+                  Add SQL Project Screenshot
                 </div>
-                <!-- When you add a real image, use it like this:
-                <img src="assets/projects/project.jpg" alt="Project title and description" loading="lazy" />
-                -->
               </div>
+
               <div class="project-info">
-                <h3>Blog Platform</h3>
+                <p class="hero-eyebrow">DATABASES</p>
+                <h2>SQL Data Analysis</h2>
+
                 <p>
-                  A modern blog platform with Markdown support. It includes SEO
-                  optimization, category management, and a comment system.
+                  A planned hands-on SQL project demonstrating how to retrieve,
+                  filter, aggregate, and analyze structured data to answer
+                  practical business questions.
                 </p>
+
+                <p>
+                  Potential tasks include grouping records, calculating summary
+                  statistics, joining related tables, and identifying trends.
+                  Publish this project after implementing and testing the
+                  queries against a real practice dataset.
+                </p>
+
                 <div class="project-tech">
-                  <span class="tech-tag">Next.js</span>
-                  <span class="tech-tag">MDX</span>
-                  <span class="tech-tag">Prisma</span>
-                  <span class="tech-tag">Vercel</span>
+                  <span class="tech-tag">SQL</span>
+                  <span class="tech-tag">MySQL</span>
+                  <span class="tech-tag">JOIN</span>
+                  <span class="tech-tag">GROUP BY</span>
+                  <span class="tech-tag">Data Analysis</span>
                 </div>
+
                 <div class="project-links">
-                  <a
-                    href="https://demo.example.com"
-                    class="project-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Live Demo</a
-                  >
-                  <a
-                    href="https://github.com/username/blog-platform"
-                    class="project-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >GitHub Repo</a
-                  >
+                  <span class="project-link">Planned</span>
                 </div>
               </div>
-            </div>
+            </article>
 
-            <div class="project-card-large">
+            <!-- Project 4: This portfolio website -->
+            <article class="project-card-large">
               <div class="project-image">
+                <img
+                  src="assets/projects/portfolio-website.jpg"
+                  alt="Screenshot of the personal portfolio website"
+                  loading="lazy"
+                  onerror="
+                    this.style.display = 'none';
+                    this.nextElementSibling.style.display = 'flex';
+                  "
+                />
                 <div
                   class="image-placeholder"
                   role="img"
-                  aria-label="Project image"
+                  aria-label="Portfolio website screenshot placeholder"
+                  style="display: none"
                 >
-                  Project Image
+                  Add Portfolio Screenshot
                 </div>
-                <!-- When you add a real image, use it like this:
-                <img src="assets/projects/project.jpg" alt="Project title and description" loading="lazy" />
-                -->
               </div>
+
               <div class="project-info">
-                <h3>Portfolio Website</h3>
+                <p class="hero-eyebrow">PERSONAL PROJECT</p>
+                <h2>Personal Portfolio Website</h2>
+
                 <p>
-                  A responsive, performance-focused portfolio website. Built
-                  with modern CSS techniques, smooth animations, and a design
-                  that meets accessibility standards.
+                  Customized a responsive portfolio website to present my
+                  education, technical skills, and project experience in a
+                  professional format for recruiters.
                 </p>
+
+                <p>
+                  The website uses a straightforward front-end structure, making
+                  it easy to maintain and update as I complete more projects and
+                  develop new skills.
+                </p>
+
                 <div class="project-tech">
                   <span class="tech-tag">HTML5</span>
                   <span class="tech-tag">CSS3</span>
                   <span class="tech-tag">JavaScript</span>
-                  <span class="tech-tag">GitHub Pages</span>
+                  <span class="tech-tag">Responsive Design</span>
                 </div>
-                <div class="project-links">
-                  <a
-                    href="https://demo.example.com"
-                    class="project-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Live Demo</a
-                  >
-                  <a
-                    href="https://github.com/username/portfolio"
-                    class="project-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >GitHub Repo</a
-                  >
-                </div>
-              </div>
-            </div>
 
-            <div class="project-card-large">
-              <div class="project-image">
-                <div
-                  class="image-placeholder"
-                  role="img"
-                  aria-label="Project image"
-                >
-                  Project Image
-                </div>
-                <!-- When you add a real image, use it like this:
-                <img src="assets/projects/project.jpg" alt="Project title and description" loading="lazy" />
-                -->
-              </div>
-              <div class="project-info">
-                <h3>API Gateway</h3>
-                <p>
-                  An API gateway solution for microservice architectures. It
-                  includes rate limiting, authentication, and request routing.
-                </p>
-                <div class="project-tech">
-                  <span class="tech-tag">Node.js</span>
-                  <span class="tech-tag">Express</span>
-                  <span class="tech-tag">Redis</span>
-                  <span class="tech-tag">Docker</span>
-                </div>
                 <div class="project-links">
+                  <!-- Add your real repository URL when available -->
                   <a
-                    href="https://demo.example.com"
+                    href="YOUR_PORTFOLIO_REPOSITORY_URL"
                     class="project-link"
                     target="_blank"
                     rel="noopener noreferrer"
-                    >Live Demo</a
                   >
-                  <a
-                    href="https://github.com/username/api-gateway"
-                    class="project-link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >GitHub Repo</a
-                  >
+                    Source Code
+                  </a>
                 </div>
               </div>
-            </div>
+            </article>
           </div>
+        </div>
+      </section>
+
+      <section class="contact-cta">
+        <div class="container">
+          <h2>Let's Connect</h2>
+          <p>
+            I'm looking for entry-level opportunities where I can contribute my
+            technical skills, learn from experienced professionals, and grow
+            through practical work.
+          </p>
+          <a href="contact.html" class="btn btn-primary">Contact Me</a>
         </div>
       </section>
     </main>
@@ -388,23 +359,26 @@
     <footer class="footer">
       <div class="container">
         <div class="footer-content">
-          <p>&copy; 2024 Portfolio. All rights reserved.</p>
+          <p>&copy; 2026 Ilyas Wahyu Bharata. All rights reserved.</p>
+
           <div class="social-links">
             <a
-              href="https://github.com"
+              href="https://github.com/YOUR_USERNAME"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
               >GitHub</a
             >
+
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/YOUR_USERNAME/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
               >LinkedIn</a
             >
-            <a href="mailto:email@example.com" aria-label="Email">Email</a>
+
+            <a href="contact.html" aria-label="Contact me">Contact</a>
           </div>
         </div>
       </div>

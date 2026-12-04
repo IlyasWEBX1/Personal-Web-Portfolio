@@ -1,16 +1,17 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <meta
       name="description"
-      content="Personal Portfolio Website - Showcasing projects and skills"
+      content="Ilyas Wahyu Bharata's portfolio showcasing projects in data processing, Excel, SQL, web development, and IT."
     />
-    <meta name="author" content="Your Name" />
+    <meta name="author" content="Ilyas Wahyu Bharata" />
     <meta
       name="keywords"
-      content="portfolio, web developer, full stack developer, projects, cv, frontend developer, backend developer, UI/UX designer"
+      content="Ilyas Wahyu Bharata, Informatics Graduate, Excel, SQL, Data Processing, IT Support, Administration, PostgreSQL, Django, React"
     />
 
     <!-- Favicon -->
@@ -21,80 +22,73 @@
       href="assets/apple-touch-icon.png"
     />
 
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://yourwebsite.com/" />
-
-    <!-- Open Graph / Facebook -->
+    <!-- Social sharing metadata -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://yourwebsite.com/" />
-    <meta property="og:title" content="Portfolio - Your Name" />
+    <meta property="og:title" content="Ilyas Wahyu Bharata | Portfolio" />
     <meta
       property="og:description"
-      content="Full Stack Developer & UI/UX Designer Portfolio"
+      content="Explore my projects in data processing, Excel, SQL, web development, and IT."
     />
-    <meta
-      property="og:image"
-      content="https://yourwebsite.com/assets/og-image.jpg"
-    />
+    <!-- Add your deployed website URL and social preview image when available. -->
 
-    <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://yourwebsite.com/" />
-    <meta property="twitter:title" content="Portfolio - Your Name" />
+    <meta property="twitter:title" content="Ilyas Wahyu Bharata | Portfolio" />
     <meta
       property="twitter:description"
-      content="Full Stack Developer Portfolio"
-    />
-    <meta
-      property="twitter:image"
-      content="https://yourwebsite.com/assets/og-image.jpg"
+      content="Projects in data processing, Excel, SQL, web development, and IT."
     />
 
-    <title>Portfolio - Home</title>
+    <title>Ilyas Wahyu Bharata | Portfolio</title>
+
     <link rel="stylesheet" href="styles.css" />
 
-    <!-- Structured Data (JSON-LD) -->
+    <!-- Structured Data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "Person",
-        "name": "Your Name",
-        "jobTitle": "Full Stack Developer",
-        "url": "https://yourwebsite.com",
-        "sameAs": [
-          "https://github.com/username",
-          "https://linkedin.com/in/username"
-        ],
-        "email": "email@example.com",
+        "name": "Ilyas Wahyu Bharata",
+        "jobTitle": "Informatics Graduate",
+        "description": "An Informatics graduate interested in data processing, business reporting, administration, and IT support.",
         "knowsAbout": [
-          "Web Development",
-          "JavaScript",
+          "Microsoft Excel",
+          "SQL",
+          "Data Processing",
+          "PostgreSQL",
+          "Python",
+          "Django",
           "React",
-          "Node.js",
-          "UI/UX Design"
+          "Software Testing"
         ]
       }
     </script>
   </head>
-  <body>
-    <!-- Skip to main content link for accessibility -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
 
+  <body>
+    <!-- Accessibility -->
+    <a href="#main-content" class="skip-link"> Skip to main content </a>
+
+    <!-- Navigation -->
     <header class="header">
       <nav class="navbar">
         <div class="container">
           <div class="nav-brand">
-            <a href="index.html">Portfolio</a>
+            <a href="index.html">Ilyas Bharata</a>
           </div>
+
           <ul class="nav-menu" id="navMenu">
-            <li><a href="index.html" class="active">Home</a></li>
+            <li>
+              <a href="index.html" class="active" aria-current="page"> Home </a>
+            </li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
+
           <button
             class="nav-toggle"
             id="navToggle"
             aria-label="Toggle navigation"
+            aria-expanded="false"
           >
             <span></span>
             <span></span>
@@ -105,156 +99,295 @@
     </header>
 
     <main id="main-content">
+      <!-- Hero -->
       <section class="hero">
         <div class="container">
           <div class="hero-content">
-            <h1 class="hero-title">
-              Hello, I'm <span class="highlight">Your Name</span>
-            </h1>
-            <p class="hero-subtitle">Full Stack Developer & UI/UX Designer</p>
-            <p class="hero-description">
-              I'm a software developer who builds user-focused solutions with
-              modern web technologies and is passionate about performance and
-              accessibility.
+            <p class="hero-eyebrow">
+              Informatics Graduate · Universitas Muhammadiyah Surakarta
             </p>
+
+            <h1 class="hero-title">
+              Hello, I'm
+              <span class="highlight">Ilyas Wahyu Bharata</span>
+            </h1>
+
+            <p class="hero-subtitle">Data Processing, Administration & IT</p>
+
+            <p class="hero-description">
+              I'm an Informatics graduate interested in using technology to
+              organize information, process data, and support everyday business
+              operations. My background includes Excel, SQL, databases, web
+              application development, and software testing. I'm looking for
+              opportunities to apply these skills, learn from real-world work,
+              and grow professionally.
+            </p>
+
             <div class="hero-cta">
-              <a href="assets/cv.pdf" class="btn btn-primary" download
-                >Download CV</a
-              >
-              <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
+              <a href="assets/cv.pdf" class="btn btn-primary" download>
+                Download CV
+              </a>
+
+              <a href="projects.html" class="btn btn-secondary">
+                Explore My Projects
+              </a>
             </div>
           </div>
+
           <div class="hero-image">
             <div
               class="profile-placeholder"
-              role="img"
-              aria-label="Your Name - Full Stack Developer profile photo"
+              role="group"
+              aria-label="Profile photo of Ilyas Wahyu Bharata"
             >
-              <span>Profile Photo</span>
+              <span>
+                <img
+                  src="assets/profile.jpeg"
+                  alt="Ilyas Wahyu Bharata"
+                  loading="eager"
+                />
+              </span>
             </div>
-            <!-- When you add a real image, use it like this:
-            <img src="assets/profile.jpg" alt="Your Name - Full Stack Developer" loading="lazy" />
-            -->
           </div>
         </div>
       </section>
 
+      <!-- About -->
       <section class="about">
         <div class="container">
           <h2 class="section-title">About Me</h2>
+
           <div class="about-content">
             <div class="about-text">
               <p>
-                I have 5+ years of experience in software development. I
-                specialize in frontend and backend technologies, and I make a
-                point of staying current with modern frameworks and best
-                practices.
+                I graduated with a degree in Informatics from Universitas
+                Muhammadiyah Surakarta. Through my studies and projects, I
+                gained experience working with databases, web technologies, data
+                processing, and software testing.
               </p>
+
               <p>
-                In my projects I prioritize the user experience, follow clean
-                code principles, and maintain an approach that is always open to
-                continuous learning.
+                My undergraduate thesis involved developing a digital product
+                catalog with analytics and product recommendations for CV. CKA
+                Solo. This project gave me practical experience in building a
+                web application, working with PostgreSQL, and evaluating system
+                functionality and performance.
+              </p>
+
+              <p>
+                I'm particularly interested in work that requires accuracy,
+                structured problem-solving, documentation, and organizing
+                information. I'm continuing to improve my Excel and SQL skills
+                while exploring opportunities in administration, reporting, data
+                processing, and entry-level IT.
               </p>
             </div>
+
             <div class="skills">
-              <h3>Technologies</h3>
+              <h3>Skills & Tools</h3>
+
               <div class="skills-grid">
-                <span class="skill-tag">HTML5</span>
-                <span class="skill-tag">CSS3</span>
-                <span class="skill-tag">JavaScript</span>
-                <span class="skill-tag">React</span>
-                <span class="skill-tag">Node.js</span>
+                <span class="skill-tag">Microsoft Excel</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">Data Processing</span>
+                <span class="skill-tag">PostgreSQL</span>
                 <span class="skill-tag">Python</span>
+                <span class="skill-tag">Django</span>
+                <span class="skill-tag">React</span>
+                <span class="skill-tag">HTML & CSS</span>
                 <span class="skill-tag">Git</span>
-                <span class="skill-tag">Responsive Design</span>
+                <span class="skill-tag">Software Testing</span>
+                <span class="skill-tag">Technical Documentation</span>
               </div>
             </div>
           </div>
         </div>
       </section>
 
+      <!-- Featured Projects -->
       <section class="featured-projects">
         <div class="container">
           <h2 class="section-title">Featured Projects</h2>
+
+          <p class="section-description">
+            A selection of academic and practical projects that demonstrate my
+            experience with data, databases, and software development.
+          </p>
+
           <div class="projects-preview">
-            <div class="project-card">
+            <!-- Project 1: Undergraduate Thesis -->
+            <article class="project-card">
               <div class="project-image">
                 <div
                   class="image-placeholder"
                   role="img"
-                  aria-label="Project image"
+                  aria-label="Digital product catalog and analytics project preview"
                 >
-                  Project Image
+                  <img
+                    src="assets/projects/product-catalog.png"
+                    alt="Digital product catalog and analytics system"
+                    loading="lazy"
+                  />
                 </div>
-                <!-- When you add a real image, use it like this:
-                <img src="assets/projects/project1.jpg" alt="Project Title 1 - A project built with modern web technologies" loading="lazy" />
-                -->
+              </div>
+
+              <div class="project-info">
+                <h3>Digital Product Catalog & Analytics</h3>
+
+                <p>
+                  My undergraduate thesis project: a web-based product catalog
+                  with analytics and a content-based product recommendation
+                  feature.
+                </p>
+
+                <div class="skills-grid">
+                  <span class="skill-tag">Django</span>
+                  <span class="skill-tag">React</span>
+                  <span class="skill-tag">PostgreSQL</span>
+                  <span class="skill-tag">Testing</span>
+                </div>
+
+                <div class="project-links">
+                  <a href="projects.html" class="project-link">
+                    View Project Details
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: Excel and Data Processing -->
+            <article class="project-card">
+              <div class="project-image">
+                <div
+                  class="image-placeholder"
+                  role="img"
+                  aria-label="Excel data processing and reporting project preview"
+                >
+                  <img
+                    src="assets/projects//excel-dashboard.png"
+                    alt="Excel reporting dashboard"
+                    loading="lazy"
+                  />
+                </div>
               </div>
               <div class="project-info">
-                <h3>Project Title 1</h3>
+                <h3>Excel & Data Reporting</h3>
+
                 <p>
-                  This project was built using modern web technologies.
+                  A practical project in progress focused on spreadsheet
+                  organization, data cleaning, formulas, summaries, and business
+                  reporting.
                 </p>
+
+                <div class="skills-grid">
+                  <span class="skill-tag">Excel</span>
+                  <span class="skill-tag">Data Cleaning</span>
+                  <span class="skill-tag">Reporting</span>
+                </div>
+
                 <div class="project-links">
-                  <a href="#" class="project-link" target="_blank">Demo</a>
-                  <a href="#" class="project-link" target="_blank">GitHub</a>
+                  <span class="project-link"
+                    ><a
+                      href="https://docs.google.com/spreadsheets/d/1apkBm-DzvzffioHiZxAasUiYPwKoekXr/edit?usp=sharing&ouid=108218432848131708033&rtpof=true&sd=true"
+                    >
+                      View Project
+                    </a></span
+                  >
                 </div>
               </div>
+            </article>
+          </div>
+
+          <div class="section-cta">
+            <a href="projects.html" class="btn btn-outline">
+              View All Projects
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education -->
+      <section class="about">
+        <div class="container">
+          <h2 class="section-title">Education & Learning</h2>
+
+          <div class="about-content">
+            <div class="about-text">
+              <h3>Bachelor's Degree in Informatics</h3>
+
+              <p>Universitas Muhammadiyah Surakarta (UMS)</p>
+
+              <p>
+                My academic background covered programming, databases, web
+                development, and information systems. My undergraduate thesis
+                combined these areas in a practical application.
+              </p>
             </div>
-            <div class="project-card">
-              <div class="project-image">
-                <div
-                  class="image-placeholder"
-                  role="img"
-                  aria-label="Project image"
-                >
-                  Project Image
-                </div>
-                <!-- When you add a real image, use it like this:
-                <img src="assets/projects/project2.jpg" alt="Project Title 2 - A user-friendly, high-performance application" loading="lazy" />
-                -->
+
+            <div class="skills">
+              <h3>Professional Development</h3>
+
+              <div class="skills-grid">
+                <span class="skill-tag"> Excel Training </span>
+                <span class="skill-tag"> SQL Intermediate — HackerRank </span>
+                <span class="skill-tag"> Continued Technical Learning </span>
               </div>
-              <div class="project-info">
-                <h3>Project Title 2</h3>
-                <p>
-                  A user-friendly application focused on high performance.
-                </p>
-                <div class="project-links">
-                  <a href="#" class="project-link" target="_blank">Demo</a>
-                  <a href="#" class="project-link" target="_blank">GitHub</a>
-                </div>
-              </div>
+
+              <p>
+                I continue to develop my spreadsheet, data-processing, and
+                technical skills through structured learning and hands-on
+                practice.
+              </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      <!-- Contact CTA -->
+      <section class="featured-projects">
+        <div class="container">
+          <h2 class="section-title">Let's Connect</h2>
+
+          <p class="section-description">
+            I'm interested in entry-level opportunities in administration, data
+            processing, reporting, and IT. Feel free to get in touch to discuss
+            opportunities or my projects.
+          </p>
+
           <div class="section-cta">
-            <a href="projects.html" class="btn btn-outline"
-              >View All Projects</a
-            >
+            <a href="contact.html" class="btn btn-primary"> Contact Me </a>
           </div>
         </div>
       </section>
     </main>
 
+    <!-- Footer -->
     <footer class="footer">
       <div class="container">
         <div class="footer-content">
-          <p>&copy; 2024 Portfolio. All rights reserved.</p>
+          <p>&copy; 2026 Ilyas Wahyu Bharata. All rights reserved.</p>
+
           <div class="social-links">
+            <!-- Replace these links with your actual profiles. -->
             <a
-              href="https://github.com"
+              href="https://github.com/YOUR_USERNAME"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              >GitHub</a
             >
+              GitHub
+            </a>
+
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/YOUR_USERNAME/"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              >LinkedIn</a
             >
-            <a href="mailto:email@example.com" aria-label="Email">Email</a>
+              LinkedIn
+            </a>
+
+            <a href="contact.html" aria-label="Contact"> Contact </a>
           </div>
         </div>
       </div>
@@ -263,3 +396,4 @@
     <script src="script.js"></script>
   </body>
 </html>
+```

@@ -17,7 +17,7 @@ A modern, responsive, and performance-optimized personal portfolio website. Show
 
 ## Live Demo
 
-[🎮 View Live Demo](https://personal-portfolio-websiteee.netlify.app/)
+[🎮 View Live Demo](https://ersonal-portfolio-websiteee.netlify.app/)
 
 ## Technologies
 
@@ -41,7 +41,6 @@ cd personal-portfolio-website
 2. Open the project in your preferred code editor (VS Code recommended)
 
 3. Start a local server. You can use one of the following methods:
-
    - **VS Code Live Server**: Install the Live Server extension and click "Go Live"
    - **Python**: Run `python -m http.server 8000` in the project directory
    - **Node.js**: Install `http-server` globally with `npm install -g http-server`, then run `http-server`
@@ -191,7 +190,6 @@ const response = await fetch("https://formspree.io/f/YOUR_FORM_ID", {
 ```
 
 2. **EmailJS**:
-
    - Sign up at [emailjs.com](https://www.emailjs.com/)
    - Configure service and template
    - Add EmailJS script to HTML and update `script.js` with your service ID and template ID
@@ -209,7 +207,6 @@ const response = await fetch("https://formspree.io/f/YOUR_FORM_ID", {
 ```
 
 2. **Project Images**:
-
    - Add project images to `assets/projects/` folder
    - Replace placeholders in `projects.html` with actual images
    - Use WebP format for better performance
