@@ -96,17 +96,11 @@ if (contactForm) {
             //         showFormMessage('Something went wrong. Please try again.', 'error');
             //     });
 
-            // Option 3: Using mailto (fallback)
-            const mailtoLink = `mailto:email@example.com?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(`Name: ${data.name}\nEmail: ${data.email}\n\nMessage:\n${data.message}`)}`;
-            window.location.href = mailtoLink;
-            
-            // Show success message
-            showFormMessage('Your email app is opening. You can send your message.', 'success');
-            contactForm.reset();
+            showFormMessage('The contact form is not configured yet. Please reach me through GitHub or LinkedIn.', 'error');
             
         } catch (error) {
             console.error('Form submission error:', error);
-            showFormMessage('Something went wrong. Please try again or email directly.', 'error');
+            showFormMessage('Something went wrong. Please reach me through GitHub or LinkedIn.', 'error');
         }
     });
 }

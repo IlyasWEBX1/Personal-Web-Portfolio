@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://yourwebsite.com/sitemap.xml
+Sitemap: https://ilyaswebportfolio.netlify.app/sitemap.xml

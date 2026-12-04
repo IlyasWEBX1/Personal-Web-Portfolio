@@ -1,21 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://yourwebsite.com/</loc>
-    <lastmod>2024-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://ilyaswebportfolio.netlify.app/</loc>
   </url>
   <url>
-    <loc>https://yourwebsite.com/projects.html</loc>
-    <lastmod>2024-01-01</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://ilyaswebportfolio.netlify.app/projects.html</loc>
   </url>
   <url>
-    <loc>https://yourwebsite.com/contact.html</loc>
-    <lastmod>2024-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://ilyaswebportfolio.netlify.app/contact.html</loc>
   </url>
 </urlset>
